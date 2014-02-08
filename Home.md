@@ -62,7 +62,9 @@ How to we want to qualify its use?
 
 #### DevOps
 
-Options suggested: Puppet, Chef, Ansible
+Options suggested: Puppet, Chef, Ansible.
+
+Parked as [inappropriate](https://groups.google.com/d/msg/afnog-sse/slOLMAN1B2U/mZ551MHEKwcJ) for now.
 
 #### Requested by participants
 
