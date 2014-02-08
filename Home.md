@@ -59,3 +59,24 @@ How to we want to qualify its use?
 * ISPs and universities want RADIUS.
 * Everyone including them wants LDAP.
 * LDAP + Kerberos gives us passwordless token login between systems.
+
+#### DevOps
+
+Options suggested: Puppet, Chef, Ansible
+
+#### Requested by participants
+
+* "Scalable Opensource Storage Solutions eg Openstack, Eucalyptus
+* Efficient Logfile Managment, centralized syslog
+* Syslog/ng
+* Daily reporting (logwatch?)
+* Enterprise Intrusion Detection
+* [Scalable services](https://afnog.org/applications/admin/detail_fellowship.php?id=714):
+
+> As sysadmin on the biggest ISP in Benin, we used to set up servers. Most of the time, we put all application dependencies on the same server: database server, http server, dns server, mail server, etc. We know that this is a very, very bad approach, but sometimes, we did not have the choice. Moving forward, we use a "distributed" approach: use database from another server, or dns from another server for example.
+>
+> But we notice that, even with internal users (employees) those solutions did not work well when number of users trying to use the same resources (applications) is large (continuously growing) or when there is high latency on network. For external users (clients, suppliers, on field technicians), it's worst. Before, we were thinking that, we can solve this issue by using server with more capacity (more memory, more disk capacity, more processor, etc) and by given big bandwidth on datacenter network access.
+>
+> Unfortunately, none of those solutions works as expected. So we are planning to set a high availability infrastructure in our datacenter to better serve users. Based on our reading on the field, we have general ideas: set a load balancer, put servers in cluster, etc. The technical workshop on Scalable Internet Services is an opportunity to finally get accurate knowledge and really learn by practice.
+
+Are we actually going to address this? For which servers? What are the real underlying problems?
